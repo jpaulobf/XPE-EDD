@@ -7,7 +7,6 @@ import sys
 
 subprocess.check_call([
     sys.executable, "-m", "pip", "install",
-    "--break-system-packages",
     "-r", "./simulations/requirements.txt"
 ])
 
